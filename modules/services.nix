@@ -17,10 +17,10 @@
   };
 
   services.syncthing = {
-    enable = true;
+    enable = false;
     user = "paskalsq";
     dataDir = "/home/paskalsq/.config/syncthing";
     configDir = "/home/paskalsq/.config/syncthing";
-    openDefaultPorts = true;
+    openDefaultPorts = false;
   };
 }
