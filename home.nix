@@ -88,7 +88,6 @@
   nodejs
   gcc
   btop
-  vesktop
   ayugram-desktop
   signal-desktop
   v2rayn
