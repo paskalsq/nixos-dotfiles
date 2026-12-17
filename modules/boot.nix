@@ -22,20 +22,20 @@
   '';
 
   # NFS
-  boot.supportedFilesystems = [ "nfs" ];
-  services.rpcbind.enable = true;
-  fileSystems."/DataHDD" = {
-    device = "10.10.10.10:/mnt/nfs";
-    fsType = "nfs";
-    options = [
-      "defaults"
-      "nofail"
-      "x-systemd.automount"
-      "_netdev"
-      "vers=4.2"
-      "soft"
-      "timeo=30"
-      "retrans=3"
-    ];
-  };
+#  boot.supportedFilesystems = [ "nfs" ];
+#  services.rpcbind.enable = true;
+#  fileSystems."/DataHDD" = {
+#    device = "10.10.10.10:/mnt/nfs";
+#    fsType = "nfs";
+#    options = [
+#      "defaults"
+#      "nofail"
+#      "x-systemd.automount"
+#      "_netdev"
+#      "vers=4.2"
+#      "soft"
+#      "timeo=30"
+#      "retrans=3"
+#    ];
+#  };
 }

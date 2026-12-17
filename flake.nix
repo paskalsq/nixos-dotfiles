@@ -30,8 +30,8 @@
         desktop = mkHost {
           hostModules = [
             ./hosts/desktop/hardware-configuration.nix
-            # ./hosts/desktop/nvidia.nix
-            ./hosts/desktop/intel.nix
+            ./hosts/desktop/nvidia.nix
+            #./hosts/desktop/intel.nix
           ];
         };
       };

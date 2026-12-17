@@ -24,5 +24,6 @@
     dotnet-aspnetcore_10
     webkitgtk_4_1
     libnotify
+    moonlight-qt
   ];
 }

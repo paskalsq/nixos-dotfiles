@@ -13,7 +13,7 @@
     enable = true;
     backend = "nftables";
     allowedTCPPorts = [ 8000 4533 9180 8384 8008 1234 5900 ];
-    allowedUDPPorts = [ ];
+    allowedUDPPorts = [ 48000 ];
     trustedInterfaces = [ "virbr0" ];
   };
 
