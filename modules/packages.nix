@@ -25,5 +25,7 @@
     webkitgtk_4_1
     libnotify
     moonlight-qt
+    vscode
+    unityhub
   ];
 }

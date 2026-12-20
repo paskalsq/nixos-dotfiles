@@ -6,7 +6,12 @@
   programs.gamescope.enable = true;
   programs.dms-shell.enable = true;
   programs.droidcam.enable = true;
+  programs.git.lfs.enable = true;
+  programs.nix-ld.enable = true;
 
+  programs.nix-ld.libraries = with pkgs; [
+    ncurses
+  ];
   programs.git = {
     enable = true;
     config.safe.directory = "/home/paskalsq/nixos-dotfiles";
