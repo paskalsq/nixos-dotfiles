@@ -4,7 +4,7 @@
   programs.zsh.enable = true;
   programs.dconf.enable = true;
   programs.gamescope.enable = true;
-  programs.dms-shell.enable = true;
+  programs.dux-shell.enable = true;
   programs.droidcam.enable = true;
   programs.git.lfs.enable = true;
   programs.nix-ld.enable = true;

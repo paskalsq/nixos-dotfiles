@@ -4,7 +4,7 @@
   networking = {
     networkmanager.enable = true;
     networkmanager.dns = "none";
-    nameservers = [ "10.10.10.10" "127.0.0.1" ];
+    nameservers = [ "10.10.10.1" ];
   };
   systemd.services.NetworkManager-wait-online.enable = false;
   
