@@ -12,8 +12,8 @@
   networking.firewall = {
     enable = true;
     backend = "nftables";
-    allowedTCPPorts = [ 8000 4533 9180 8384 8008 1234 5900 ];
-    allowedUDPPorts = [ 48000 ];
+    allowedTCPPorts = [ 8000 4533 9180 8384 8008 1234 5900 25565 ];
+    allowedUDPPorts = [ 48000 25565 ];
     trustedInterfaces = [ "virbr0" ];
   };
 
