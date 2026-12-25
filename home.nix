@@ -89,8 +89,7 @@
   gcc
   btop
   ayugram-desktop
-  signal-desktop
-  v2rayn
+  #v2rayn
   xray
   obsidian
   mpv
@@ -101,31 +100,22 @@
   qbittorrent
   feh
   libnotify
-  flameshot
   rofi
   dracula-theme
   papirus-icon-theme
   bibata-cursors
   libayatana-appindicator
   libappindicator-gtk3
-  lmstudio
-  jamesdsp
+ # lmstudio
   grim
   slurp
   dunst
   quickshell
   xwayland-satellite
-  vulkan-tools
-  umu-launcher
-  rustdesk
-  filezilla
   unzip
   unrar
-  parsec-bin
-  teamspeak6-client
   dnsutils
-  spotify
-  wireshark
+  vesktop
 ];
 
 }

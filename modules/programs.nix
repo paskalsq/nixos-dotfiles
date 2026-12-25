@@ -8,7 +8,7 @@
   programs.droidcam.enable = true;
   programs.git.lfs.enable = true;
   programs.nix-ld.enable = true;
-
+  documentation.doc.enable = false;
   programs.nix-ld.libraries = with pkgs; [
     ncurses
   ];

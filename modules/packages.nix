@@ -7,8 +7,8 @@
     alacritty
     pavucontrol
     docker-compose
-    librewolf
-    polychromatic
+   # librewolf
+   # polychromatic
     android-tools
     pulseaudio
     wlr-randr
@@ -20,12 +20,13 @@
     virtiofsd
     mpv
     python3
-    dotnet-aspnetcore_9
+    #dotnet-aspnetcore_9
     dotnet-aspnetcore_10
     webkitgtk_4_1
     libnotify
     moonlight-qt
     vscode
     unityhub
+    brave-origin
   ];
 }

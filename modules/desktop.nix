@@ -4,17 +4,17 @@
   services.displayManager.ly.enable = true;
   programs.niri.enable = true;
 
-  services.xserver = {
-    enable = true;
-    autoRepeatDelay = 200;
-    autoRepeatInterval = 35;
-    windowManager.qtile = {
-      enable = true;
-      extraPackages = pythonPackages: with pythonPackages; [
-        qtile-extras
-      ];
-    };
-  };
+#  services.xserver = {
+#    enable = true;
+#    autoRepeatDelay = 200;
+#    autoRepeatInterval = 35;
+#    windowManager.qtile = {
+#      enable = true;
+#      extraPackages = pythonPackages: with pythonPackages; [
+#        qtile-extras
+#      ];
+#    };
+#  };
   services.xserver.xkb = {
     layout = "us,ru";
     variant = "";

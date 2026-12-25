@@ -126,7 +126,7 @@ binds {
     Print { screenshot; }
     XF86Launch1 { screenshot; }
     Mod+Shift+E { quit; }
-    Mod+B hotkey-overlay-title="Open Browser" { spawn "librewolf"; }
+    Mod+B hotkey-overlay-title="Open Browser" { spawn "brave-origin"; }
     Mod+Return hotkey-overlay-title="Open Terminal" { spawn "alacritty"; }
     Super+E hotkey-overlay-title="Run Thunar" { spawn "thunar"; }
     Mod+D repeat=false { toggle-overview; }
