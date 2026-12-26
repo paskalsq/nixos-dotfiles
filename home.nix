@@ -89,7 +89,7 @@
   gcc
   btop
   ayugram-desktop
-  #v2rayn
+ # v2rayn
   xray
   obsidian
   mpv

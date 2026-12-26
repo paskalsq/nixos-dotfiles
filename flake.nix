@@ -7,14 +7,19 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    incy = {
+      url = "github:paskalsq/incy-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = { self, nixpkgs, home-manager, ... }:
+  outputs = { self, nixpkgs, home-manager, incy, ... }:
     let
       mkHost = { hostModules }: nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
         modules = hostModules ++ [
           ./configuration.nix
+          incy.nixosModules.default
           home-manager.nixosModules.home-manager
           {
             home-manager.useGlobalPkgs = true;

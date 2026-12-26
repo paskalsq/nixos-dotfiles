@@ -20,6 +20,26 @@
         "type": "github"
       }
     },
+    "incy": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798310069,
+        "narHash": "sha256-sYx0tKvRn6Dx2eunwFkcb+ApqLjigoNvcqI5HPVPy7k=",
+        "owner": "paskalsq",
+        "repo": "incy-nix",
+        "rev": "e9a1e1babb73a2d85f639c3b04e962c291f22040",
+        "type": "github"
+      },
+      "original": {
+        "owner": "paskalsq",
+        "repo": "incy-nix",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1798133650,
@@ -37,6 +57,7 @@
     "root": {
       "inputs": {
         "home-manager": "home-manager",
+        "incy": "incy",
         "nixpkgs": "nixpkgs"
       }
     }

@@ -31,4 +31,8 @@
     XKB_DEFAULT_OPTIONS = "grp:alt_shift_toggle";
     DOTNET_ROOT = "${pkgs.dotnet-aspnetcore_9}/share/dotnet";
   };
+  systemd.services."home-manager-paskalsq".environment = {
+  GIO_USE_VFS = "local";
+  GVFS_DISABLE_FUSE = "1";
+};
 }

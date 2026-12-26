@@ -3,6 +3,7 @@
 {
   programs.zsh.enable = true;
   programs.dconf.enable = true;
+  programs.incy.enable = true;
   programs.gamescope.enable = true;
   programs.dux-shell.enable = true;
   programs.droidcam.enable = true;
